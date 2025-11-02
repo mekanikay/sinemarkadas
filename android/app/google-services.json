@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "402349733827",
+    "project_id": "film-izleme-projesi-328e7",
+    "storage_bucket": "film-izleme-projesi-328e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402349733827:android:d2da484b5c8399bdbdef76",
+        "android_client_info": {
+          "package_name": "com.example.sinemarkadas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "402349733827-73012g4avc0a7nuvgdqm8orjn5d47j9e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzBAMmNZdzK1wtTbWWV43y69mnSihGtmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "402349733827-73012g4avc0a7nuvgdqm8orjn5d47j9e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
